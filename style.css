@@ -1,0 +1,136 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #edf1f8;
+  color: #17243c;
+  min-height: 100vh;
+}
+
+.header {
+  background: linear-gradient(135deg, #101b35, #244b83);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+  border-radius: 0 0 25px 25px;
+}
+
+.header h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+.header p {
+  margin-top: 9px;
+  color: #d4e2f8;
+}
+
+main {
+  width: 92%;
+  max-width: 600px;
+  margin: 25px auto;
+}
+
+.clock {
+  background: white;
+  text-align: center;
+  padding: 23px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #00000012;
+  margin-bottom: 30px;
+}
+
+#clock {
+  font-size: 38px;
+  font-weight: bold;
+  color: #245ca5;
+  font-variant-numeric: tabular-nums;
+}
+
+#date {
+  margin-top: 9px;
+  color: #68758a;
+  font-size: 15px;
+}
+
+h2 {
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.app-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: white;
+  padding: 16px;
+  margin-bottom: 13px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #17243c;
+  box-shadow: 0 3px 12px #00000010;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.app-card:active {
+  transform: scale(0.97);
+}
+
+.app-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  font-size: 26px;
+}
+
+.blue {
+  background: #dceaff;
+}
+
+.green {
+  background: #d9f5e7;
+}
+
+.purple {
+  background: #eee3ff;
+}
+
+.orange {
+  background: #ffebd3;
+}
+
+.app-name {
+  flex: 1;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.arrow {
+  font-size: 30px;
+  color: #8a98ac;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #7a8799;
+  font-size: 13px;
+}
+
+@media (max-width: 400px) {
+  #clock {
+    font-size: 32px;
+  }
+
+  .app-name {
+    font-size: 14px;
+  }
+}
